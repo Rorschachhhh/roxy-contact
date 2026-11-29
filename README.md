@@ -8,6 +8,6 @@
 
 ## 交流与联系
 
-- Telegram 交流群：<https://t.me/+_lOsXtUCD9MxNzY1>
+- Telegram 交流群：<https://t.me/+HrmYU0kEdKMwNjA1>
 
 > 本页仅作入口与联系备份使用。
